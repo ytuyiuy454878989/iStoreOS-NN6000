@@ -1,4 +1,4 @@
-name: istoreos-nn6000 build
+name: istoreos-nn6000 build-20261204
 
 on:
   workflow_dispatch:
